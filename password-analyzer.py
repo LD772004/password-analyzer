@@ -49,5 +49,6 @@ if __name__ == "__main__":
         print("Conseils :")
         for f in result["feedback"]:
             print("-", f)
-
-    print("\nExemple de mot de passe fort :", generate_strong_password())
+    input("\nAppuyez sur Entrée pour générer un mot de passe fort...")
+    if input:
+        print("\nExemple de mot de passe fort :", generate_strong_password())
